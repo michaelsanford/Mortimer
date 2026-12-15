@@ -14,32 +14,27 @@
     "sbom": "cyclonedx-npm --output-format JSON --output-file bom.json"
   },
   "dependencies": {
-    "chart.js": "^4.6.1",
-    "lucide-react": "^1.61.0",
+    "chart.js": "^4.6.3",
+    "lucide-react": "^1.91.0",
     "react": "^19.3.1",
-    "react-chartjs-2": "^5.3.1",
+    "react-chartjs-2": "^6.0.0",
     "react-dom": "^19.3.1"
   },
-  "_overrides_comment": "All dev-only transitive pins (never bundled). Most reach us through @cyclonedx/cyclonedx-npm; source-map-js (GHSA-68fv-2mgg-jv7q) comes via @babel/core and postcss; http-cache-semantics (GHSA-ch52-4w7c-c8xp) comes via make-fetch-happen -> node-gyp -> libxmljs2. Each pin is the minimum patched release inside the existing major, so no consumer sees a breaking change. Drop an entry once the upstream chain ships the fix.",
+  "_overrides_comment": "Dev-only transitive pin (never bundled). source-map-js (GHSA-68fv-2mgg-jv7q) comes via postcss and magicast. The pin is the minimum patched release inside the existing major, so no consumer sees a breaking change. Drop it once the upstream chain ships the fix.",
   "overrides": {
-    "brace-expansion": "^2.1.4",
-    "fast-uri": "^3.1.7",
-    "http-cache-semantics": "^4.3.0",
-    "ip-address": "^10.7.4",
-    "js-yaml": "^4.3.2",
     "source-map-js": "^1.2.2"
   },
   "devDependencies": {
-    "@cyclonedx/cyclonedx-npm": "^6.0.1",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
+    "@cyclonedx/cyclonedx-npm": "^7.0.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "@vitest/coverage-v8": "^5.0.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "happy-dom": "^21.0.4",
-    "oxlint": "^1.89.0",
+    "oxlint": "^1.98.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5"
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
   }
 }
