@@ -11,7 +11,7 @@
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "preview": "vite preview",
-    "sbom": "cyclonedx-npm --output-format JSON --output-file bom.json"
+    "sbom": "cyclonedx-npm --spec-version 1.6 --output-format JSON --output-file bom.json"
   },
   "dependencies": {
     "chart.js": "^4.6.3",

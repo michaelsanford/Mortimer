@@ -86,7 +86,7 @@ the `coverage-report` artifact on each [CI run](https://github.com/michaelsanfor
 Generate a [CycloneDX](https://cyclonedx.org/) Software Bill of Materials locally:
 
 ```bash
-npm run sbom   # writes bom.json (CycloneDX 1.7 JSON)
+npm run sbom   # writes bom.json (CycloneDX 1.6 JSON)
 ```
 
 CI regenerates this on every run, publishes it as the `sbom-cyclonedx` build artifact, and
